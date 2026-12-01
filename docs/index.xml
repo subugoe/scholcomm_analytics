@@ -9,8 +9,172 @@
 <link>https://subugoe.github.io/scholcomm_analytics/</link>
 <atom:link href="https://subugoe.github.io/scholcomm_analytics/index.xml" rel="self" type="application/rss+xml"/>
 <description>A blog where you’ll find insights from our work as Data Analysts in the domain of scholarly communication at Göttingen State and University Library.</description>
-<generator>quarto-1.9.30</generator>
-<lastBuildDate>Wed, 15 Jul 2026 22:00:00 GMT</lastBuildDate>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Mon, 30 Nov 2026 23:00:00 GMT</lastBuildDate>
+<item>
+  <title>Retrospect: University Rankings Under Scrutiny – Open Access as a Performance Indicator and Institutional Perspectives from Germany and the Netherlands</title>
+  <dc:creator>Sophia Dörner</dc:creator>
+  <link>https://subugoe.github.io/scholcomm_analytics/posts/ranking_workshop/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>The interactive online workshop was organised by Sophia Dörner (SUB Göttingen, OA Datenpraxis), Tung Tung Chan (Erasmus University Rotterdam), Sarah Spiegel (German Rectors’ Conference, HRK) and Thed van Leeuwen (CWTS, Leiden University). Around 100 participants joined. The presentation slides are openly available on Zenodo: <span class="citation" data-cites="Slides26">Dörner et al. (2026)</span>.</p>
+<section id="insights-from-the-short-presentations" class="level2">
+<h2 class="anchored" data-anchor-id="insights-from-the-short-presentations">Insights from the short presentations</h2>
+<section id="open-access-in-institutional-rankings" class="level3">
+<h3 class="anchored" data-anchor-id="open-access-in-institutional-rankings">Open Access in Institutional Rankings</h3>
+<p>Sophia Dörner compared five ranking systems that provide OA indicators<sup>1</sup>: the Leiden Ranking (Traditional and Open Edition), the SCImago Institutions Rankings (SIR), the QS World University Rankings: Sustainability (QS) and the COKI OA Dashboard. They differ in nearly every respect:</p>
+<ul>
+<li><strong>Coverage.</strong> Only 47 of 2,929 unique German institutions (1.6%) appear in all five systems, and 87.7% of them appear only in COKI.</li>
+<li><strong>Data sources.</strong> The rankings use different bibliographic sources (Web of Science, Scopus, OpenAlex, Crossref) and OA status sources (Unpaywall or OpenAlex), with different definitions. OpenAlex counts conference papers as articles, Web of Science does not.</li>
+<li><strong>Rank consequences.</strong> Changing the data source changes the ranks. Median rank shifts for German universities between the two Leiden editions range from 2 to 8 positions, depending on the field, and globally from 39 to 59.</li>
+<li><strong>Weight and transparency.</strong> In league tables OA has little influence on the total score: 2% in SIR and 1% in QS. Leiden and COKI report OA shares as individual indicators, and rankings built on open data let institutions check the data and report errors to the providers. QS is the only system that collects data directly from institutions.</li>
+</ul>
+<p>The conclusion: the five systems are comparable only to a very limited extent, and league tables are less suited for OA monitoring.</p>
+</section>
+<section id="dutch-perspectives-on-university-rankings" class="level3">
+<h3 class="anchored" data-anchor-id="dutch-perspectives-on-university-rankings">Dutch Perspectives on University Rankings</h3>
+<p>Tung Tung Chan described a Dutch paradox. Dutch universities have led the reform of recognition and rewards and signed <a href="https://sfdora.org/">DORA</a> and <a href="https://www.coara.org/">CoARA</a>, yet they still compete in rankings for recruitment and reputation. The 2023 recommendation paper of the Universities of the Netherlands (UNL) <span class="citation" data-cites="UNL23">(Universiteiten van Nederland (UNL) 2023)</span> puts it succinctly: rankings shape behaviour far more than they measure quality. Two Dutch examples illustrated the range of institutional responses to rankings. Utrecht University stopped providing data to the Times Higher Education (THE) rankings in 2023, although its promotion committees still tended to value journal prestige. Rotterdam School of Management, by contrast, uses rankings to recruit international students and manages 16 of them with a dedicated team. Chan’s lessons: rankings are powerful governance tools, alternative definitions of excellence are possible but hard to implement, and real change requires courageous leadership. She asked: What behaviours do rankings create in our institution, and are they helping us achieve our mission?</p>
+</section>
+<section id="german-perspective-on-university-rankings" class="level3">
+<h3 class="anchored" data-anchor-id="german-perspective-on-university-rankings">German Perspective on University Rankings</h3>
+<p>Sarah Spiegel presented the <a href="https://www.hrk.de/forschung/serviceprojekt-internationale-hochschulrankings/">HRK service project International University Rankings</a>, which advises universities, monitors ranking developments and builds a network for ranking officers. She named several problems identified by the service project:</p>
+<ul>
+<li><strong>Coverage.</strong> Only a small share of German institutions appears in international rankings, and the non-university research organisations are mostly absent. Rankings rely largely on Scopus and Web of Science which index only part of the world’s journals (70% of 82 German area studies journals are in neither).</li>
+<li><strong>Reputation.</strong> At THE, reputation surveys make up 33% of the overall score and over 50% in some fields such as arts and humanities.</li>
+<li><strong>Commercialisation.</strong> Rankers act as arbiters and as consultants at the same time. When THE relaunched its Impact Rankings with a participation fee in 2025, the HRK campaigned against it <span class="citation" data-cites="Spiegel2026">(Spiegel 2026)</span> and nearly all German universities withdrew.</li>
+</ul>
+</section>
+</section>
+<section id="what-the-discussions-revealed" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-discussions-revealed">What the discussions revealed</h2>
+<p>Across the discussion rounds, participants kept returning to a few themes, whether the topic was OA or rankings in general.</p>
+<p><strong>Rankings say little about what institutions care about.</strong> Most participants said OA plays little or no role in the rankings their institution uses, even though many strongly support OA through policies, monitors and OA officers. Where OA is tracked, it serves funder reporting, the open science strategy, hiring or the annual report. Several named the Leiden Ranking Open Edition as the only ranking with a real OA focus.</p>
+<p><strong>Opaque and inconsistent data.</strong> Black-box methodologies, paywalls and composite indicators make it impossible to see what drove a change. Participants also pointed to biases, low reproducibility and unknown data quality. For OA, there is no shared definition, Gold, Green and Hybrid are classified differently, Green and Diamond OA are poorly tracked, and some doubted that OpenAlex records are fully reliable without additional curation. Indicators tend to favour volume and institutions that can afford Gold OA. Monitoring in-house, with open data or a current research information system (CRIS), provides an alternative, but monitors do not share definitions, scope or categories either. Transparency about what is counted and which data sources are used is therefore necessary for interpreting results.</p>
+<p><strong>Context matters.</strong> Publishing behaviour depends more on discipline than on institution, and humanities researchers often do not find their journals in rankings at all. In Germany, OA monitoring is tied to funding and reporting, and institutes that already publish 90% to 100% OA see little reason to compare themselves through rankings.</p>
+<p><strong>Use inside institutions.</strong> Decision-makers tend to look at positions, may not understand how much the data source matters, and may cherry-pick numbers. Reading results properly takes capacity and bibliometric expertise. OA usually sits in the library and rankings in central administration or with a ranking coordinator, with irregular exchange between them.</p>
+<p><strong>Marketing tool, and why not simply leave?</strong> One participant asked whether commercial league tables serve policy and quality assessment at all, or mainly marketing and consultancy. The Dutch recommendation paper sees them as suited, at best, for marketing. The HRK does not pay the THE participation fee and recommends not buying such products, but it cannot bind its members, and there are no sanctions for abstaining. Withdrawal can be read as weakness, particularly by institutions with a declining rank, and rankers can rank institutions regardless of their participation. Rankings also matter less for institutions that do not compete in the international student market.</p>
+<p><strong>Incentives and gaming.</strong> One respondent argued that counting OA directly would encourage OA publishing, while another warned against making OA a goal in itself. Paper mills, which distort citation counts, were seen as a greater danger to gaming OA indicators than self-citations. A question about publication pressure and how publishers profit from it pointed the discussion to the Publish, Review, Curate (PRC) model, which separates publishing from journal-based selection and could thereby ease that pressure.</p>
+</section>
+<section id="initiatives-for-fairer-assessment" class="level2">
+<h2 class="anchored" data-anchor-id="initiatives-for-fairer-assessment">Initiatives for fairer assessment</h2>
+<p>Participants pointed to several initiatives that offer alternatives or a counterweight to rankings: DORA and CoARA address how research is assessed, the Barcelona Declaration how information is made open, and More Than Our Rank how institutions describe themselves.</p>
+<ul>
+<li><a href="https://sfdora.org/">DORA</a> <span class="citation" data-cites="DORA">(<em><span class="nocase">San Francisco Declaration on Research Assessment</span></em> 2012)</span> asks not to use journal-based metrics such as the Journal Impact Factor as a stand-in for the quality of individual articles or researchers, and to value all outputs, including datasets and software.</li>
+<li><a href="https://www.coara.org/">CoARA</a> (Coalition for Advancing Research Assessment, <span class="citation" data-cites="CoARA">Arentoft et al. (2022)</span>) aims to reform research assessment with more weight on qualitative factors. Its four core commitments are to recognise the diversity of research and careers, to base assessment primarily on qualitative judgement supported by responsible use of indicators, to abandon inappropriate uses of metrics, and to avoid rankings of research organisations in research assessment.</li>
+<li><a href="https://barcelona-declaration.org/">Barcelona Declaration on Open Research Information</a> <span class="citation" data-cites="Barcelona">(Barcelona Declaration on Open Research Information et al. 2024)</span> asks organisations that carry out, fund or evaluate research to make openness the default for research information, to use services that support it, to sustain open infrastructures and to work together on the transition from closed to open.</li>
+<li><a href="https://inorms.net/more-than-our-rank/">More Than Our Rank</a> <span class="citation" data-cites="inorms">(INORMS 2022)</span> invites institutions, ranked or not, to publish a narrative statement about what makes them more than their rank.</li>
+</ul>
+<p>All four are voluntary and none changes how rankings are made, but they give libraries and research offices something to refer to when arguing for change.</p>
+</section>
+<section id="starting-points-what-participants-said-would-help" class="level2">
+<h2 class="anchored" data-anchor-id="starting-points-what-participants-said-would-help">Starting points: what participants said would help</h2>
+<p>Asked what could help staff interpret rankings critically, how libraries and research offices could collaborate and how to push for open methodology, participants suggested:</p>
+<ol type="1">
+<li><strong>Set up an institutional ranking policy</strong> that covers how to deal with rankings internally and how to communicate them in the media: which rankings you follow, what for, who owns the data and who speaks to the press. Participants found recommendations, such as those from the HRK service project for dealing with THE and QS <span class="citation" data-cites="plocher">(Plocher 2019)</span>, helpful. A help desk would also be welcome.</li>
+<li><strong>Bring library and administration together.</strong> One participant saw the problem in the division of perspectives: administration promote rankings, while librarians and open science officers do not.</li>
+<li><strong>Look at indicators, not positions.</strong> Participants wished for rankings that do not merge aspects into one score, as composite indicators allow no conclusions about a single aspect at an individual institution. They named the <a href="https://open.leidenranking.com/">Leiden Ranking Open Edition</a> as a role model.</li>
+<li><strong>Use and support open data.</strong> Suggestions included not relying on rankings built on closed systems, supporting open ranking systems and the initiatives above, and, for some, a European alternative to proprietary providers.</li>
+<li><strong>Monitor in-house and document definitions.</strong> Use your own data and state which definitions and sources your numbers are based on.</li>
+<li><strong>Ask the Dutch questions.</strong> What behaviours do rankings create at our institution, and are they helping us achieve our mission?</li>
+</ol>
+</section>
+<section id="summary-and-conclusions" class="level2">
+<h2 class="anchored" data-anchor-id="summary-and-conclusions">Summary and conclusions</h2>
+<section id="summary-of-the-talks" class="level3">
+<h3 class="anchored" data-anchor-id="summary-of-the-talks">Summary of the talks</h3>
+<p>Thed van Leeuwen closed the workshop with a summary of the three talks.</p>
+<p><strong>Rankings and OA.</strong> Sophia Dörner gave an overview of those university rankings that contain some Open Science (OS) or OA aspects. It was striking that the THE and Shanghai rankings, two highly prolific ones, were both absent from this analysis: they cover neither OS nor OA. The COKI ranking offers the lowest bar for inclusion, so the number of institutions from low- and middle-income countries (LMICs) is relatively high, which adds to its usability. Basic characteristics a ranking could or should offer are 1) ownership, 2) the quality of the metadata, 3) the coverage of LMIC institutions and 4) the coverage of multiple languages. In composite indicators, OA covers only a very small portion. This diminishes the relevance of OS and OA for such a ranking and, vice versa, lowers the usefulness of that ranking for broader purposes.</p>
+<p><strong>The Dutch perspective.</strong> Tung Tung Chan focused on the apparent paradox that the intensified competition between universities for the sparse places at the top conflicts with academic values. Dutch universities have a relatively strong influence on the assessment of research and on the conditions under which it takes place. Even so, shifting away from rankings would require brave leadership, in particular from a single university taking that step.</p>
+<p><strong>The German perspective.</strong> Sarah Spiegel described a careful, critical attitude towards rankings in Germany, where they are both hated and loved. German universities struggle with an issue that plays out less for foreign universities: research in Germany is to a large part embedded in other publicly funded research institutes, under the umbrellas of the Max Planck, Helmholtz, Leibniz and Fraunhofer societies. Less research funding therefore ends up in universities, and their output is smaller. Six issues make rankings problematic: 1) the connected issues of publication language and research domain, 2) impact rankings that are still strongly influenced by research metrics, 3) gaming and cheating provoked by rankings, such as the transfer market for academic top players and the merging of smaller units into larger, more visible ones, 4) the definition of academic staff and 5) the data on student populations, both based on Anglo-American systems, and 6) the differing ways in which science systems are funded, which lead to different possibilities for universities to reach the top.</p>
+</section>
+<section id="conclusions-from-the-discussions" class="level3">
+<h3 class="anchored" data-anchor-id="conclusions-from-the-discussions">Conclusions from the discussions</h3>
+<p>The discussions added the view from the participants’ own institutions:</p>
+<ul>
+<li><strong>Rankings are not neutral measurements.</strong> Data sources, definitions, coverage and reputation surveys shape the results, and disciplines and national research systems limit what a league table can say. For OA, individual indicators based on open data are more informative than composite indicators in league tables.</li>
+<li><strong>Rankings are used anyway.</strong> They work as governance tools, as marketing and as a signal for international students. A joint exit is hard, so the question for most institutions is how to deal with rankings and not only whether.</li>
+<li><strong>Responsibility is split inside institutions.</strong> A shared ranking policy, communication between library and administration and clearer data ownership were practical answers.</li>
+<li><strong>Openness is the common thread.</strong> Open data lets institutions check, correct and contest what is reported about them. Commercial providers that act as arbiter and consultant at once are a structural problem that individual institutions cannot solve alone.</li>
+</ul>
+<p>The central question of the workshop was therefore less “How do we climb the ranking?” than “Which ranking, if any, tells us something useful, and who decides?” Institutions should define for themselves what excellence means.</p>
+</section>
+</section>
+
+<section id="references" class="level1">
+
+
+
+
+</section>
+
+
+<div id="quarto-appendix" class="default"><section id="funding-acknowledgements" class="level2 appendix"><h2 class="anchored quarto-appendix-heading">Funding Acknowledgements</h2><div class="quarto-appendix-contents">
+
+<p>This workshop was part of the <a href="https://oa-datenpraxis.de/">OA Datenpraxis</a> project, funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) – <a href="https://gepris.dfg.de/gepris/projekt/528466070">528466070</a></p>
+</div></section><section class="quarto-appendix-contents" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent">
+<div id="ref-CoARA" class="csl-entry">
+Arentoft, Michael, Stephane Berghmans, Lidia Borrell-Damian, et al. 2022. <em><span class="nocase">Agreement on Reforming Research Assessment</span></em>. <a href="https://doi.org/10.5281/ZENODO.13480728">https://doi.org/10.5281/ZENODO.13480728</a>.
+</div>
+<div id="ref-Barcelona" class="csl-entry">
+Barcelona Declaration on Open Research Information, Bianca Kramer, Cameron Neylon, and Ludo Waltman. 2024. <em>Barcelona Declaration on Open Research Information</em>. <a href="https://doi.org/10.5281/ZENODO.10958522">https://doi.org/10.5281/ZENODO.10958522</a>.
+</div>
+<div id="ref-Slides26" class="csl-entry">
+Dörner, Sophia, Tung Tung Chan, and Sarah Spiegel. 2026. <em>University Rankings Under Scrutiny – Open Access as a Performance Indicator and Institutional Perspectives from Germany and the Netherlands</em>. <a href="https://doi.org/10.5281/ZENODO.24083314">https://doi.org/10.5281/ZENODO.24083314</a>.
+</div>
+<div id="ref-inorms" class="csl-entry">
+INORMS. 2022. <em>More Than Our Rank</em>. <a href="https://inorms.net/more-than-our-rank/">https://inorms.net/more-than-our-rank/</a>.
+</div>
+<div id="ref-plocher" class="csl-entry">
+Plocher, Grit. 2019. <em><span class="nocase">Handlungsempfehlungen THE und QS Ranking</span></em>. Poster. Eberhard Karls Universität Tübingen. <a href="https://www.hrk.de/fileadmin/redaktion/hrk-hauptseite/Forschung/Rankingprojekt/NWV_2019/2019-11-26_HRK_Rankings_Poster_Empfehlungen_THE_und_QS_U_Tuebingen.pdf">https://www.hrk.de/fileadmin/redaktion/hrk-hauptseite/Forschung/Rankingprojekt/NWV_2019/2019-11-26_HRK_Rankings_Poster_Empfehlungen_THE_und_QS_U_Tuebingen.pdf</a>.
+</div>
+<div id="ref-DORA" class="csl-entry">
+<em><span class="nocase">San Francisco Declaration on Research Assessment</span></em>. 2012. <a href="https://sfdora.org/">https://sfdora.org/</a>.
+</div>
+<div id="ref-Spiegel2026" class="csl-entry">
+Spiegel, Sarah. 2026. <em>Does a Sustainability Ranking Still Matter If Universities Have to Pay to Participate?</em> <a href="https://www.eua.eu/our-work/expert-voices/does-a-sustainability-ranking-still-matter-if-universities-have-to-pay-to-participate.html">https://www.eua.eu/our-work/expert-voices/does-a-sustainability-ranking-still-matter-if-universities-have-to-pay-to-participate.html</a>.
+</div>
+<div id="ref-UNL23" class="csl-entry">
+Universiteiten van Nederland (UNL). 2023. <em>Ranking the University: On the Effects of Rankings on the Academic Community and How to Overcome Them</em>. Recommendation paper. DANS Data Station Social Sciences; Humanities. <a href="https://doi.org/10.17026/SS/XGDX0H">https://doi.org/10.17026/SS/XGDX0H</a>.
+</div>
+</div></section><section id="footnotes" class="footnotes footnotes-end-of-document"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
+
+<ol>
+<li id="fn1"><p>The full analysis is available at: <a href="https://oa-datenpraxis.de/en/rankings.html" class="uri">https://oa-datenpraxis.de/en/rankings.html</a>↩︎</p></li>
+</ol>
+</section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@article{dörner2026,
+  author = {Dörner, Sophia},
+  title = {Retrospect: {University} {Rankings} {Under} {Scrutiny} –
+    {Open} {Access} as a {Performance} {Indicator} and {Institutional}
+    {Perspectives} from {Germany} and the {Netherlands}},
+  journal = {Scholarly Communication Analytics},
+  date = {2026-12-01},
+  url = {https://subugoe.github.io/scholcomm_analytics/posts/ranking_workshop/},
+  langid = {en},
+  abstract = {University rankings influence how institutions present
+    themselves and how others see them, and Open Access (OA) is
+    increasingly one of the dimensions on which institutions are
+    compared. But what do rankings actually measure, and what does that
+    mean for how institutions deal with them? The workshop approached
+    this from three perspectives: how data sources and indicator design
+    shape the OA results of five rankings, how Dutch universities
+    respond to rankings, and which problems the German perspective
+    points to. This post summarises the presentations and discussions
+    and collects what participants said would help them deal with
+    rankings.}
+}
+</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-dörner2026" class="csl-entry quarto-appendix-citeas">
+Dörner, Sophia. 2026. <span>“Retrospect: University Rankings Under
+Scrutiny – Open Access as a Performance Indicator and Institutional
+Perspectives from Germany and the Netherlands.”</span> <em>Scholarly
+Communication Analytics</em>, accepted, December 1. <a href="https://subugoe.github.io/scholcomm_analytics/posts/ranking_workshop/">https://subugoe.github.io/scholcomm_analytics/posts/ranking_workshop/</a>.
+</div></div></section></div> ]]></description>
+  <guid>https://subugoe.github.io/scholcomm_analytics/posts/ranking_workshop/</guid>
+  <pubDate>Mon, 30 Nov 2026 23:00:00 GMT</pubDate>
+  <media:content url="https://subugoe.github.io/scholcomm_analytics/posts/ranking_workshop/preview.png" medium="image" type="image/png" height="144" width="144"/>
+</item>
 <item>
   <title>Introducing an MCP Server for ORION-DBs</title>
   <dc:creator>Najko Jahn</dc:creator>
