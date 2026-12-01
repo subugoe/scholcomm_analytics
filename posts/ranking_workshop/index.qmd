@@ -17,9 +17,11 @@ abstract: "University rankings influence how institutions present themselves and
 image: preview.png
 bibliography: references.bib
 title-block-banner: false
+doi: "10.59350/tw179-6gg68"
 citation:
   container-title: "Scholarly Communication Analytics"
   type: article-journal
+  doi: "10.59350/tw179-6gg68"
 google-scholar: true
 ---
 
